@@ -1,0 +1,1 @@
+SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", ATTR{idVendor}=="3738", ATTR{idProduct}=="00b4", TAG+="uaccess"
